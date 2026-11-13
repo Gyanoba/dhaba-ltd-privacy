@@ -36,7 +36,7 @@
 <body>
 <main>
 <h1>Dhaba Ltd Privacy Policy</h1>
-<p class="meta">Effective 1 November 2026 · Gyanoba</p>
+<p class="meta">Effective 13 November 2026 · Gyanoba</p>
 
 <p>This policy explains what information the mobile game <strong>Dhaba Ltd</strong> (Android package
 <code>com.gyanoba.games.dhaba</code>, "the game") collects, why, and what you can do about it. The game is made by
@@ -48,11 +48,11 @@
 <ul>
   <li>You can play without an account. Signing in with Google is optional and only used to keep your progress in the cloud.</li>
   <li>The game never asks for your phone number, contacts, photos or precise location.</li>
-  <li>The game has no ads and no in-app purchases.</li>
+  <li>The game shows ads from Google AdMob, only when you choose to watch one for a bonus. It has no in-app purchases.</li>
   <li>Your progress and settings are saved on your phone. If you sign in with Google, a copy is also kept in the cloud so you can move it to another phone.</li>
-  <li>To fix crashes, improve the game and update its content, the game sends usage and crash data to Google Firebase. It is tied to random device identifiers, not to your name.</li>
+  <li>To fix crashes, improve the game and update its content, the game sends usage and crash data to Google Firebase and GameAnalytics. It is tied to random device identifiers, not to your name, and you can turn it off in <em>Settings → Share usage data</em>.</li>
   <li>You can delete your account and cloud save at any time from inside the game (<a href="#delete-account">how</a>).</li>
-  <li>We never sell your data or use it for advertising.</li>
+  <li>We never sell your data. Google AdMob uses your device's advertising ID to show and measure ads; where the law requires it, the game asks for your consent first, and you can change your choice in the game.</li>
 </ul>
 </div>
 
@@ -91,8 +91,8 @@ LLC:</p>
 phone, the game may sign you in again automatically after a reinstall, so it can offer to load your progress; Android
 shows you when this happens. Your cloud save can be read and changed only by you, signed in to your own account.</p>
 
-<h2>3. Usage and crash data collected through Google Firebase</h2>
-<p>Whether or not you sign in, the game uses three more Firebase services. They collect the information below
+<h2>3. Usage and crash data</h2>
+<p>Whether or not you sign in, the game uses three more Firebase services and GameAnalytics. They collect the information below
 automatically when you play. None of it includes your name or contact details, and we do not link it to your Google
 account, but it is linked to random identifiers for your device or installation, so the law treats it as personal
 data.</p>
@@ -121,44 +121,98 @@ information from Google Play (how you found and installed the game); device mode
   <td><strong>Firebase Remote Config</strong></td>
   <td>A random installation ID, app version, Android version, device language and approximate country (from your
   IP address), sent when the game downloads updated content.</td>
-  <td>To update game content (menus, events and balance) without a new app version.</td>
+  <td>To update game content (menus, events, festival dates and balance) and to switch game features on or off
+  without a new app version.</td>
+</tr>
+<tr>
+  <td><strong>GameAnalytics</strong> (GameAnalytics ApS)</td>
+  <td>A random user ID it creates for the game; device model, Android version, language, app version and approximate
+  country; when and how long you play; and the same game events as above (levels, upgrades, gems earned and spent,
+  ads watched).</td>
+  <td>Game dashboards that show where players get stuck and how the game's economy is balanced.</td>
 </tr>
 </table>
 </div>
 
 <p>We do not link this information to your identity or your Google sign-in, and we do not combine it with data from
-other apps or websites. The game itself does not show ads and does not use the advertising ID for advertising; Firebase may read it
-as part of its standard analytics.</p>
+other apps or websites. You can turn usage data off at any time in <em>Settings → Share usage data</em>: the game then
+stops sending analytics events and crash reports from that phone.</p>
 
-<h2>4. How we share information</h2>
+<h2>4. Ads (Google AdMob)</h2>
+<p>The game offers optional rewarded ads: a button marked as an ad lets you watch a short video for a bonus (for
+example more coins or a faster helper). Nothing in the game needs an ad: you can play every part of it without
+watching one, and the game shows no banner ads. Ads are served by <strong>Google AdMob</strong> (Google
+LLC). To show and measure ads, and to prevent fraud, AdMob collects:</p>
+<ul>
+  <li>the Android advertising ID and other device identifiers;</li>
+  <li>device model, Android version, language and the app's version;</li>
+  <li>approximate location (country or city), derived from your IP address;</li>
+  <li>which ads were shown, watched or tapped, and diagnostic information about ad loading.</li>
+</ul>
+<p>Where the law requires consent (the European Economic Area, the United Kingdom, Switzerland and some US states),
+the game shows Google's consent form before any ad is requested, and you can change your choice at any time in
+<em>Settings → Privacy choices</em>. Elsewhere, Google may use this information to show personalised ads; you can reset
+or delete your advertising ID, or opt out of personalised ads, in your phone's settings (Android <em>Settings → Privacy
+→ Ads</em>). Ads in the game are limited to content rated PG (parental guidance) or milder. See
+<a href="https://policies.google.com/technologies/partner-sites">How Google uses information from sites or apps that use
+its services</a> and the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
+
+<h2>5. Inviting friends</h2>
+<p>The game can give you an invite code to send to a friend. To make codes work without an account, the game signs in
+to a separate Firebase project area anonymously and creates a random user ID (no name, email or phone number). Cloud
+Firestore stores your code with that random ID, and, when a friend uses your code, an invite record with both random
+IDs, the code, and when the friend joined and reached the reward. When a friend installs the game from your invite link,
+the game reads the invite code from Google Play's install referrer. This is used only to give both of you your invite
+rewards and to stop codes being misused.</p>
+
+<h2>6. Sharing pictures and playing together</h2>
+<ul>
+  <li><strong>Sharing a moment:</strong> the camera button takes a picture of your restaurant and opens WhatsApp or your
+  phone's share menu. The picture and message go only where you send them; we don't receive them. The picture is kept
+  in the game's temporary storage on your phone.</li>
+  <li><strong>Playing together (Jugalbandi):</strong> two phones on the same Wi-Fi find each other and exchange game
+  moves directly over the local network. Nothing is sent to us or to the internet, and no chat or personal information
+  is exchanged.</li>
+</ul>
+
+<h2>7. How we share information</h2>
 <ul>
   <li><strong>Google</strong> processes the information above, including your sign-in details and cloud save, for us,
   as our service provider, under the
   <a href="https://firebase.google.com/terms/data-processing-terms">Firebase data processing terms</a>. See
   <a href="https://firebase.google.com/support/privacy">Privacy and Security in Firebase</a> and the
   <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</li>
+  <li><strong>Google AdMob</strong> receives the ad information in section 4 and uses it as described in Google's
+  policies, including to show and measure ads.</li>
+  <li><strong>GameAnalytics ApS</strong> processes usage data for us as our service provider. See the
+  <a href="https://gameanalytics.com/privacy">GameAnalytics privacy policy</a>.</li>
   <li><strong>Legal reasons:</strong> we may disclose information if the law requires it.</li>
-  <li>We don't sell, rent or trade information to anyone, and we don't share it for advertising.</li>
+  <li>We don't sell, rent or trade information to anyone.</li>
 </ul>
 
-<h2>5. Where it is stored and for how long</h2>
-<p>Firebase stores data on Google servers, which may be outside your country, including in the United States.
+<h2>8. Where it is stored and for how long</h2>
+<p>Firebase and AdMob store data on Google servers, and GameAnalytics on its own servers, which may be outside your
+country, including in the United States and the European Union.
 Transfers of data from the EU, EEA or UK are covered by the Standard Contractual Clauses in the Firebase data
 processing terms.
 Information is sent over encrypted connections (HTTPS).</p>
 <ul>
   <li>Analytics event data is kept for up to 14 months, then deleted automatically.</li>
   <li>Crash reports are kept for 90 days.</li>
+  <li>Invite codes and invite records stay while the game uses them; email us to have yours deleted.</li>
   <li>The random installation identifiers stay until you uninstall the game or clear its data.</li>
   <li>Your account details and cloud save stay until you delete your account. <strong>Settings → Reset
   progress</strong> deletes the cloud save too. Signing out keeps them, so you can sign in again later.</li>
   <li>Data on your phone stays until you delete the game or its data.</li>
 </ul>
 
-<h2>6. Your choices and rights</h2>
+<h2>9. Your choices and rights</h2>
 <ul>
-  <li><strong>Reset or delete your advertising ID:</strong> Android <em>Settings → Privacy → Ads</em> (the name differs
-  by phone).</li>
+  <li><strong>Reset or delete your advertising ID, or opt out of personalised ads:</strong> Android <em>Settings → Privacy
+  → Ads</em> (the name differs by phone).</li>
+  <li><strong>Ad consent:</strong> where the law asks for it, change your choice in <em>Settings → Privacy choices</em>.
+  You can also simply never tap an ad button.</li>
+  <li><strong>Stop usage data:</strong> turn off <em>Settings → Share usage data</em>.</li>
   <li><strong>Don't sign in:</strong> the game works fully without an account, and you can sign out at any time in
   <em>Settings → Cloud save</em>.</li>
   <li><strong>Delete your game data:</strong> uninstall the game, clear its storage, or use <em>Settings → Reset
@@ -176,30 +230,32 @@ without an account.</p>
 <a href="mailto:hello@gyanoba.com?subject=Delete%20my%20Dhaba%20Ltd%20account">hello@gyanoba.com</a> from the Google
 account you signed in with, with the subject "Delete my Dhaba Ltd account". We delete the account, the cloud save and
 the sign-in record within 30 days and reply when it is done. Usage and crash data is not linked to your account; it is
-deleted on the schedule above, or sooner if you ask.</p>
+deleted on the schedule above, or sooner if you ask. Invite codes and invite records use a random ID, not your account;
+ask us and we will delete them too.</p>
 <p>Depending on where you live, laws such as India's Digital Personal Data Protection Act, 2023, the EU and UK
 General Data Protection Regulation, and US state privacy laws give you rights to access, correct and erase your
 personal data, to object to its use, to nominate someone to act for you (India), and to complain to a data protection
 authority (in India, the Data Protection Board of India). We use analytics and crash data to keep the game working
-and to improve it, and your sign-in details and cloud save only because you chose to sign in. The game does not show
-a consent prompt for usage data: you can limit the advertising ID in your device settings at any time, and ask us to
-delete collected data by writing to us.</p>
+and to improve it, your sign-in details and cloud save only because you chose to sign in, and ad data on the basis
+of your consent where the law requires it. You can turn usage data off in <em>Settings → Share usage data</em>, change
+your ad consent in <em>Settings → Privacy choices</em>, and ask us to delete collected data by writing to us.</p>
 
-<h2>7. Children</h2>
+<h2>10. Children</h2>
 <p>The game is meant for a general audience aged 13 and over, and it is not directed at children under 13. We do not
 knowingly collect personal information from children. If you believe a child under 13 has used the game and you want
 any data about them deleted, contact us and we will delete it. In India, players under 18 should play with the
-permission of a parent or guardian. We do not use anyone's data for advertising or targeted tracking.</p>
+permission of a parent or guardian. Ads in the game are limited to content rated PG or milder.</p>
 
-<h2>8. Changes to this policy</h2>
-<p>If the game starts collecting different information (for example if we add purchases or other sign-in options),
+<h2>11. Changes to this policy</h2>
+<p>If the game starts collecting different information (for example if we add purchases, other ad networks or other
+sign-in options),
 we will update this page and change the date at the top before that version of the game is released.</p>
 
-<h2>9. Contact</h2>
+<h2>12. Contact</h2>
 <p>Gyanoba, India · <a href="mailto:hello@gyanoba.com">hello@gyanoba.com</a><br>
 This address is also our grievance contact under India's Digital Personal Data Protection Act, 2023.</p>
 
-<footer>Dhaba Ltd · Privacy Policy · Effective 1 November 2026</footer>
+<footer>Dhaba Ltd · Privacy Policy · Effective 13 November 2026</footer>
 </main>
 </body>
 </html>
