@@ -97,12 +97,18 @@ automatically when you play. None of it includes your name or contact details, a
 account, but it is linked to random identifiers for your device or installation, so the law treats it as personal
 data.</p>
 
+<p>The game also makes a <strong>random player ID</strong> (a string of letters and digits with no name, email or
+account in it) and gives the same one to Google Analytics for Firebase, Firebase Crashlytics and GameAnalytics, so
+their reports about one player can be put together. It is kept in your save: if you use cloud save, it moves with
+your save to a new phone, and <em>Reset progress</em> keeps it. Each event also carries how many days ago the game
+was first opened on that phone.</p>
+
 <div class="table-wrap">
 <table>
 <tr><th>Service</th><th>What it collects</th><th>Why we use it</th></tr>
 <tr>
   <td><strong>Google Analytics for Firebase</strong></td>
-  <td>A random app-instance ID; the Android advertising ID where your device settings allow it; install referrer
+  <td>A random app-instance ID and the game's random player ID; the Android advertising ID where your device settings allow it; install referrer
 information from Google Play (how you found and installed the game); device model,
   Android version, language, screen size and app version; approximate country or region, derived from your IP
   address (the IP address itself is not stored); when you first open the game, how long and how often you play;
@@ -113,7 +119,7 @@ information from Google Play (how you found and installed the game); device mode
 <tr>
   <td><strong>Firebase Crashlytics</strong></td>
   <td>Crash and freeze reports: what the game was doing when it failed, device state (model, Android version,
-  free memory and storage, orientation), a random installation ID, the game's current restaurant and level, and the
+  free memory and storage, orientation), a random installation ID, the game's random player ID, the game's current restaurant and level, and the
   last few game events before the crash.</td>
   <td>To find and fix crashes.</td>
 </tr>
@@ -126,7 +132,7 @@ information from Google Play (how you found and installed the game); device mode
 </tr>
 <tr>
   <td><strong>GameAnalytics</strong> (GameAnalytics ApS)</td>
-  <td>A random user ID it creates for the game; device model, Android version, language, app version and approximate
+  <td>A random user ID it creates for the game and the game's random player ID; device model, Android version, language, app version and approximate
   country; when and how long you play; and the same game events as above (levels, upgrades, gems earned and spent,
   ads watched).</td>
   <td>Game dashboards that show where players get stuck and how the game's economy is balanced.</td>
@@ -200,7 +206,8 @@ Information is sent over encrypted connections (HTTPS).</p>
   <li>Analytics event data is kept for up to 14 months, then deleted automatically.</li>
   <li>Crash reports are kept for 90 days.</li>
   <li>Invite codes and invite records stay while the game uses them; email us to have yours deleted.</li>
-  <li>The random installation identifiers stay until you uninstall the game or clear its data.</li>
+  <li>The random installation identifiers stay until you uninstall the game or clear its data. The random player ID
+  stays in your save (and your cloud save, if you use it) until you clear the game's data or delete your account.</li>
   <li>Your account details and cloud save stay until you delete your account. <strong>Settings → Reset
   progress</strong> deletes the cloud save too. Signing out keeps them, so you can sign in again later.</li>
   <li>Data on your phone stays until you delete the game or its data.</li>
