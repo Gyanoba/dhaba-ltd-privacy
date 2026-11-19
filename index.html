@@ -36,7 +36,7 @@
 <body>
 <main>
 <h1>Dhaba Ltd Privacy Policy</h1>
-<p class="meta">Effective 13 November 2026 · Gyanoba</p>
+<p class="meta">Effective 19 November 2026 · Gyanoba</p>
 
 <p>This policy explains what information the mobile game <strong>Dhaba Ltd</strong> (Android package
 <code>com.gyanoba.games.dhaba</code>, "the game") collects, why, and what you can do about it. The game is made by
@@ -48,6 +48,8 @@
 <ul>
   <li>You can play without an account. Signing in with Google is optional and only used to keep your progress in the cloud.</li>
   <li>The game never asks for your phone number, contacts, photos or precise location.</li>
+  <li>The game can send you notifications (reminders, gifts, festivals and news) only if you allow them. You can turn
+  each kind off in <em>Settings → Notifications</em> or in your phone's settings.</li>
   <li>The game shows ads from Google AdMob, only when you choose to watch one for a bonus. It has no in-app purchases.</li>
   <li>Your progress and settings are saved on your phone. If you sign in with Google, a copy is also kept in the cloud so you can move it to another phone.</li>
   <li>To fix crashes, improve the game and update its content, the game sends usage and crash data to Google Firebase and GameAnalytics. It is tied to random device identifiers, not to your name, and you can turn it off in <em>Settings → Share usage data</em>.</li>
@@ -171,7 +173,27 @@ IDs, the code, and when the friend joined and reached the reward. When a friend 
 the game reads the invite code from Google Play's install referrer. This is used only to give both of you your invite
 rewards and to stop codes being misused.</p>
 
-<h2>6. Sharing pictures and playing together</h2>
+<h2>6. Notifications</h2>
+<p>On Android 13 and later, the game asks before it sends notifications; on older Android they are on unless you turn
+them off. There are two kinds:</p>
+<ul>
+  <li><strong>Reminders from the game itself</strong>, such as when your shop's earnings are full, a daily gift is waiting,
+  a festival starts, or you haven't played for a few days. The game schedules these on your phone when you leave it;
+  nothing is sent to us to do this.</li>
+  <li><strong>Messages we send</strong> (gifts, offers, festivals and news) through Firebase Cloud Messaging from
+  Google LLC. For this, your phone gets a push token from Firebase, a random code that lets a message reach this
+  installation of the game.</li>
+</ul>
+<p>So that we can choose who a message is for (for example, players who haven't played for a week, or players who
+read the game in Hindi), the game keeps a short device record in Cloud Firestore under a random ID created by an
+anonymous Firebase sign-in (no name, email or phone number): the push token, the game's language and version, your
+phone's time zone, whether notifications are allowed and which kinds you turned off, how far you are in the game
+(story finished, current restaurant and star level), when you last opened the game, and the last notification you
+opened. Only we can read these records. A gift sent with a message is checked and paid by the game on your phone.</p>
+<p>You can turn each kind of notification off in <em>Settings → Notifications</em>, or all of them in your phone's
+settings. The game also stops sending notifications between 10 pm and 9 am your time, except for rare urgent ones.</p>
+
+<h2>7. Sharing pictures and playing together</h2>
 <ul>
   <li><strong>Sharing a moment:</strong> the camera button takes a picture of your restaurant and opens WhatsApp or your
   phone's share menu. The picture and message go only where you send them; we don't receive them. The picture is kept
@@ -181,7 +203,7 @@ rewards and to stop codes being misused.</p>
   is exchanged.</li>
 </ul>
 
-<h2>7. How we share information</h2>
+<h2>8. How we share information</h2>
 <ul>
   <li><strong>Google</strong> processes the information above, including your sign-in details and cloud save, for us,
   as our service provider, under the
@@ -196,7 +218,7 @@ rewards and to stop codes being misused.</p>
   <li>We don't sell, rent or trade information to anyone.</li>
 </ul>
 
-<h2>8. Where it is stored and for how long</h2>
+<h2>9. Where it is stored and for how long</h2>
 <p>Firebase and AdMob store data on Google servers, and GameAnalytics on its own servers, which may be outside your
 country, including in the United States and the European Union.
 Transfers of data from the EU, EEA or UK are covered by the Standard Contractual Clauses in the Firebase data
@@ -206,6 +228,9 @@ Information is sent over encrypted connections (HTTPS).</p>
   <li>Analytics event data is kept for up to 14 months, then deleted automatically.</li>
   <li>Crash reports are kept for 90 days.</li>
   <li>Invite codes and invite records stay while the game uses them; email us to have yours deleted.</li>
+  <li>The device record for notifications is updated each time you play. A push token that stops working (for example
+  after you uninstall the game) is cleared the next time we send a message; email us to have the whole record
+  deleted.</li>
   <li>The random installation identifiers stay until you uninstall the game or clear its data. The random player ID
   stays in your save (and your cloud save, if you use it) until you clear the game's data or delete your account.</li>
   <li>Your account details and cloud save stay until you delete your account. <strong>Settings → Reset
@@ -213,13 +238,15 @@ Information is sent over encrypted connections (HTTPS).</p>
   <li>Data on your phone stays until you delete the game or its data.</li>
 </ul>
 
-<h2>9. Your choices and rights</h2>
+<h2>10. Your choices and rights</h2>
 <ul>
   <li><strong>Reset or delete your advertising ID, or opt out of personalised ads:</strong> Android <em>Settings → Privacy
   → Ads</em> (the name differs by phone).</li>
   <li><strong>Ad consent:</strong> where the law asks for it, change your choice in <em>Settings → Privacy choices</em>.
   You can also simply never tap an ad button.</li>
   <li><strong>Stop usage data:</strong> turn off <em>Settings → Share usage data</em>.</li>
+  <li><strong>Stop notifications:</strong> turn each kind off in <em>Settings → Notifications</em>, or turn the game's
+  notifications off in your phone's settings.</li>
   <li><strong>Don't sign in:</strong> the game works fully without an account, and you can sign out at any time in
   <em>Settings → Cloud save</em>.</li>
   <li><strong>Delete your game data:</strong> uninstall the game, clear its storage, or use <em>Settings → Reset
@@ -247,22 +274,22 @@ and to improve it, your sign-in details and cloud save only because you chose to
 of your consent where the law requires it. You can turn usage data off in <em>Settings → Share usage data</em>, change
 your ad consent in <em>Settings → Privacy choices</em>, and ask us to delete collected data by writing to us.</p>
 
-<h2>10. Children</h2>
+<h2>11. Children</h2>
 <p>The game is meant for a general audience aged 13 and over, and it is not directed at children under 13. We do not
 knowingly collect personal information from children. If you believe a child under 13 has used the game and you want
 any data about them deleted, contact us and we will delete it. In India, players under 18 should play with the
 permission of a parent or guardian. Ads in the game are limited to content rated PG or milder.</p>
 
-<h2>11. Changes to this policy</h2>
+<h2>12. Changes to this policy</h2>
 <p>If the game starts collecting different information (for example if we add purchases, other ad networks or other
 sign-in options),
 we will update this page and change the date at the top before that version of the game is released.</p>
 
-<h2>12. Contact</h2>
+<h2>13. Contact</h2>
 <p>Gyanoba, India · <a href="mailto:hello@gyanoba.com">hello@gyanoba.com</a><br>
 This address is also our grievance contact under India's Digital Personal Data Protection Act, 2023.</p>
 
-<footer>Dhaba Ltd · Privacy Policy · Effective 13 November 2026</footer>
+<footer>Dhaba Ltd · Privacy Policy · Effective 19 November 2026</footer>
 </main>
 </body>
 </html>
