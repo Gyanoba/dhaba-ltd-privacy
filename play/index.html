@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="hi-Latn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dhaba Ltd: apna dhaba kholo (free Android game)</title>
+<meta name="description" content="Thele se dhabe tak. Free Indian cooking game for Android, on Google Play.">
+<meta name="theme-color" content="#FF9F43">
+<meta property="og:title" content="Dhaba Ltd: thele se dhabe tak">
+<meta property="og:description" content="Free Indian cooking game for Android.">
+<meta property="og:image" content="https://gyanoba.github.io/dhaba-ltd-privacy/play/gameplay.webp">
+<link rel="icon" href="icon.webp">
+<style>
+*{box-sizing:border-box;margin:0}
+body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:#FFF4E3;color:#2A160C;-webkit-text-size-adjust:100%}
+main{max-width:480px;margin:0 auto;min-height:100vh;min-height:100svh;display:flex;flex-direction:column;background:#fff}
+.shot{position:relative;flex:1 1 auto;min-height:240px;max-height:56vh;overflow:hidden;background:#E9C79A}
+.shot img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.card{padding:18px 20px 22px}
+.app{display:flex;gap:14px;align-items:center}
+.app img{width:64px;height:64px;border-radius:15px}
+.app b{display:block;font-size:22px;line-height:1.15}
+.app span{font-size:14px;color:#6B4A36}
+h1{font-size:25px;line-height:1.2;margin:16px 0 6px}
+p{font-size:16px;line-height:1.45;color:#4B3223}
+.go{display:block;margin:18px 0 10px;padding:17px 12px;border-radius:14px;background:#0B7A3E;color:#fff;font-size:19px;font-weight:700;text-align:center;text-decoration:none}
+.go:active{background:#095F31}
+.go:focus-visible,footer a:focus-visible{outline:3px solid #FF9F43;outline-offset:3px}
+small,footer{display:block;font-size:13px;color:#6B4A36;text-align:center}
+footer{margin-top:14px}footer a{color:inherit}
+</style>
+</head>
+<body>
+<main>
+<div class="shot"><img id="shot" src="gameplay.webp" alt="Dhaba Ltd game ka ek scene" width="720" height="767"></div>
+<div class="card">
+<div class="app"><img src="icon.webp" alt="" width="64" height="64"><div><b>Dhaba Ltd</b><span>Free cooking game · Android</span></div></div>
+<h1 id="head">Thele se dhabe tak</h1>
+<p id="text">Vada pav pakao, customers ko khilao, apna dhaba bada karo.</p>
+<a class="go" id="go" href="https://play.google.com/store/apps/details?id=com.gyanoba.games.dhaba">Google Play par install karo</a>
+<small>Free game. Optional ads hain.</small>
+<footer><a href="../">Privacy policy</a> · Gyanoba</footer>
+</div>
+</main>
+<script>
+// The ad's tag picks the words and picture that match the ad, and goes on to Google Play as the install referrer.
+(function(){
+  var ads={
+    badla:["Chori kisi ki, ilzaam mera","₹50,000 ki chori ka jhootha ilzaam. Ab ek thele se apna dhaba banao."],
+    gameplay:["Khaali zameen se apna dhaba","Vada pav banao, customers ko khilao, naye table lagao."],
+    duel:["Vada pav ya pani puri? Sab banao","Apna dhaba, apna menu. Ek thele se shuru karo."],
+    pehchano:["Gateway, Charminar, Taj: ek hi game mein","Mumbai se shuru karo, har sheher mein apna dhaba kholo."]};
+  var q=new URLSearchParams(location.search),c=(q.get("utm_content")||"").toLowerCase(),k=c.split("_")[0];
+  if(Object.prototype.hasOwnProperty.call(ads,k)){
+    document.getElementById("head").textContent=ads[k][0];
+    document.getElementById("text").textContent=ads[k][1];
+    document.getElementById("shot").src=k+".webp";
+  }
+  var ref=["utm_source","utm_medium","utm_campaign","utm_content"].filter(function(n){return q.get(n)})
+    .map(function(n){return n+"="+encodeURIComponent(q.get(n))}).join("&");
+  if(ref)document.getElementById("go").href+="&referrer="+encodeURIComponent(ref);
+})();
+</script>
+</body>
+</html>
